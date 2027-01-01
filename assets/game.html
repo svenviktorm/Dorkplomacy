@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f5fb3">
+  <title>Dorkplomacy game</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="game-page" data-view="map">
+  <header class="top">
+    <a class="brand" href="/">Dorkplomacy</a>
+    <strong id="game-name"></strong>
+    <span id="phase" class="muted"></span>
+    <span class="spacer"></span>
+    <span id="user"></span>
+  </header>
+  <!-- On phones one part is shown at a time (data-view): the map, your
+       orders, or the rest of the game; the bar at the bottom switches. -->
+  <main class="game">
+    <section id="map-panel" data-view="map">
+      <div class="map-toolbar">
+        <button id="prev" title="Earlier phase" aria-label="Earlier phase">&#9664;</button>
+        <select id="phase-select" aria-label="Phase to show"></select>
+        <button id="next" title="Later phase" aria-label="Later phase">&#9654;</button>
+        <span class="spacer"></span>
+        <button id="zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+        <button id="zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+      </div>
+      <div id="map"></div>
+      <div id="click-help" class="click-help muted"></div>
+      <div id="edit-bar" class="card edit-bar hidden"></div>
+    </section>
+    <aside>
+      <section class="card" id="status" data-view="info"></section>
+      <section class="card hidden" id="sandbox-card" data-view="map orders"></section>
+      <section class="card" id="orders-card" data-view="orders">
+        <h2 id="orders-title">Your orders</h2>
+        <div class="power-chips" id="power-chips"></div>
+        <div class="tabs" id="tabs">
+          <button data-tab="text">Text</button>
+          <button data-tab="menus">Menus</button>
+          <button data-tab="click">Map</button>
+        </div>
+        <div id="tab-body"></div>
+        <div class="messages" id="messages"></div>
+        <div class="ready-bar" id="ready-bar"></div>
+      </section>
+      <section class="card" data-view="info"><h2>Powers</h2><table class="powers" id="powers"></table></section>
+      <section class="card hidden" id="results-card" data-view="map info">
+        <h2 id="results-title">Results</h2>
+        <div id="results-actions"></div>
+        <table class="results" id="results"></table>
+        <details><summary class="muted">Orders as text</summary><pre id="results-text"></pre></details>
+      </section>
+    </aside>
+  </main>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Show">
+    <button data-go="map">Map</button>
+    <button data-go="orders">Orders</button>
+    <button data-go="info">Game</button>
+  </nav>
+  <script type="module" src="/js/game.js"></script>
+</body>
+</html>

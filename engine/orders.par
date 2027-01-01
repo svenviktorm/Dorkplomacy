@@ -1,0 +1,104 @@
+%start OrderLine
+%title "Dorkplomacy order grammar"
+%comment "One line of Diplomacy orders as typed by a player"
+%line_comment "#"
+%line_comment "//"
+
+%%
+
+// One order, optionally preceded by a power label ("England: F Lon - Nth").
+// A label on its own ("England:") is allowed too. Input is split into lines
+// (and on ';') before parsing, so a typo in one order never hides the others.
+OrderLine
+    : [ PowerLabel ] [ Order ]
+    ;
+
+PowerLabel
+    : Word ':'^
+    ;
+
+Order
+    : UnitOrder
+    | BuildOrder
+    | DisbandOrder
+    | WaiveOrder
+    ;
+
+// "A Par - Bur", "F Nth C A Lon - Bel", "Mun H", "A Mun R Boh", ...
+UnitOrder
+    : UnitSpec [ Action ]
+    ;
+
+// "Build A Par", "B F StP/nc"
+BuildOrder
+    : BuildKw UnitType Location
+    ;
+
+// "Disband A Mun", "Remove F Tri"
+DisbandOrder
+    : DisbandKw UnitSpec
+    ;
+
+WaiveOrder
+    : WaiveKw
+    ;
+
+// A unit, with or without its type: "A Par", "Fleet North Sea", "Mun"
+UnitSpec
+    : [ UnitType ] Location
+    ;
+
+Action
+    : Hold
+    | Move
+    | Support
+    | Convoy
+    | Retreat
+    | DisbandAction
+    | BuildAction
+    ;
+
+Hold:          HoldKw ;
+Move:          Arrow Location [ ViaConvoy ] ;  // a retreat when in a retreat phase
+Support:       SupportKw UnitSpec [ SupportedAction ] ;
+Convoy:        ConvoyKw UnitSpec Arrow Location ;
+Retreat:       RetreatKw [ Arrow ] Location ;
+DisbandAction: DisbandKw ;
+BuildAction:   BuildKw ;                       // "A Par B"
+
+SupportedAction
+    : Arrow Location
+    | HoldKw
+    ;
+
+UnitType
+    : ArmyKw
+    | FleetKw
+    ;
+
+// Province names may span several words ("North Sea", "Gulf of Lyon").
+// The coast may be written "Spa/nc", "Spa (nc)" or "Spain (north coast)";
+// "Spa nc" is also accepted and sorted out when the name is resolved.
+Location
+    : Word { Word } [ Coast ]
+    ;
+
+Coast
+    : '/'^ Word
+    | '('^ Word { Word } ')'^
+    ;
+
+// Keywords come before `Word` so that on a tie (e.g. "army") the keyword wins.
+// Longer words ("Armenia", "Holland") are still scanned as `Word`.
+ArmyKw:     /(?i)army|a/ ;
+FleetKw:    /(?i)fleet|f/ ;
+HoldKw:     /(?i)holds?|h/ ;
+SupportKw:  /(?i)supports?|s/ ;
+ConvoyKw:   /(?i)convoys?|c/ ;
+RetreatKw:  /(?i)retreats?|r/ ;
+DisbandKw:  /(?i)disbands?|removes?|d/ ;
+BuildKw:    /(?i)builds?|b/ ;
+WaiveKw:    /(?i)waives?/ ;
+ViaConvoy:  /(?i)(via|by)\s+convoy|vc/ ;
+Arrow:      /->|=>|-|(?i)moves?\s+to|to|m/ ;
+Word:       /(?i)mid-atlantic|[\p{L}][\p{L}.']*/ ;  // the one hyphenated name

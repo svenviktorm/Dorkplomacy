@@ -1,0 +1,2720 @@
+{
+  "variant_name": "Rinascimento",
+  "victory_centers": 33,
+  "victory_requires": [
+    "ROM"
+  ],
+  "start_year": 1454,
+  "build_anywhere": true,
+  "powers": {
+    "FIR": {
+      "name": "Firenze",
+      "color": "#ee7fc6",
+      "home_supply_centers": [
+        "ARE",
+        "FIR"
+      ],
+      "starting_units": [
+        "A ARE",
+        "A FIR"
+      ]
+    },
+    "FRA": {
+      "name": "France-Ferrara",
+      "color": "#c9a586",
+      "home_supply_centers": [
+        "FER"
+      ],
+      "starting_units": [
+        "A ANN",
+        "A DOM",
+        "A FER"
+      ]
+    },
+    "GEN": {
+      "name": "Genova",
+      "color": "#1f5fbf",
+      "home_supply_centers": [
+        "AJA",
+        "GEN"
+      ],
+      "starting_units": [
+        "F AJA",
+        "F GEN"
+      ]
+    },
+    "MIL": {
+      "name": "Milano",
+      "color": "#c8322b",
+      "home_supply_centers": [
+        "MIL",
+        "PAV",
+        "PIA"
+      ],
+      "starting_units": [
+        "A MIL",
+        "A PAV",
+        "A PIA"
+      ]
+    },
+    "NAP": {
+      "name": "Napoli",
+      "color": "#4caf50",
+      "home_supply_centers": [
+        "AMA",
+        "BRI",
+        "NAP",
+        "PAL"
+      ],
+      "starting_units": [
+        "A NAP",
+        "F AMA",
+        "F BRI",
+        "F PAL"
+      ]
+    },
+    "NEU": {
+      "name": "Neutral",
+      "color": "#ffffff",
+      "neutral": true,
+      "home_supply_centers": [],
+      "starting_units": [
+        "A GNV",
+        "A TRE",
+        "A TRI"
+      ]
+    },
+    "PAP": {
+      "name": "Stato della Chiesa",
+      "color": "#f2d230",
+      "home_supply_centers": [
+        "BEN",
+        "BOL",
+        "PER",
+        "ROM"
+      ],
+      "starting_units": [
+        "A BEN",
+        "A BOL",
+        "A PER",
+        "A ROM"
+      ]
+    },
+    "PIS": {
+      "name": "Pisa-Siena",
+      "color": "#e1781e",
+      "home_supply_centers": [
+        "PIS",
+        "SIE"
+      ],
+      "starting_units": [
+        "A SIE",
+        "F PIS"
+      ]
+    },
+    "SAV": {
+      "name": "Savoia",
+      "color": "#8a4fb0",
+      "home_supply_centers": [
+        "CHA",
+        "TOR"
+      ],
+      "starting_units": [
+        "A CHA",
+        "A TOR"
+      ]
+    },
+    "TUR": {
+      "name": "Turkey",
+      "color": "#8c8c8c",
+      "home_supply_centers": [],
+      "starting_units": [
+        "F AdS",
+        "F EGa",
+        "F EMS",
+        "F OIS"
+      ]
+    },
+    "VEN": {
+      "name": "Venezia",
+      "color": "#8fd8f8",
+      "home_supply_centers": [
+        "BRE",
+        "SPA",
+        "VEN",
+        "VER"
+      ],
+      "starting_units": [
+        "A BRE",
+        "A VER",
+        "F SPA",
+        "F VEN"
+      ]
+    }
+  },
+  "territories": {
+    "ADR": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "FRA",
+      "name": "Adria",
+      "adjacent": {
+        "CHG": "both",
+        "CMC": "both",
+        "CRE": "army",
+        "FER": "army",
+        "LdV": "fleet",
+        "MAN": "army",
+        "PAD": "army",
+        "VER": "army"
+      },
+      "_pos": {
+        "x": 667,
+        "y": 312
+      }
+    },
+    "AdS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Arcipelago di Spalato",
+      "adjacent": {
+        "CAd": "fleet",
+        "CoB": "fleet",
+        "DAL": "fleet",
+        "RAG": "fleet",
+        "SPA": "fleet",
+        "TdT": "fleet",
+        "ZAR": "fleet"
+      },
+      "_pos": {
+        "x": 1221,
+        "y": 736
+      }
+    },
+    "AFR": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "TUR",
+      "name": "Africa",
+      "adjacent": {
+        "FdP": "fleet",
+        "WMS": "fleet"
+      },
+      "_pos": {
+        "x": 354,
+        "y": 1367
+      }
+    },
+    "AGR": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Agrigento",
+      "adjacent": {
+        "CAL": "army",
+        "CTN": "army",
+        "CoS": "fleet",
+        "PAL": "both",
+        "SIR": "both"
+      },
+      "_pos": {
+        "x": 821,
+        "y": 1420
+      }
+    },
+    "AJA": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "GEN",
+      "name": "Ajaccio",
+      "adjacent": {
+        "ALR": "army",
+        "ALR/ec": "fleet",
+        "ALR/wc": "fleet",
+        "CoC": "fleet",
+        "NSS": "fleet"
+      },
+      "_pos": {
+        "x": 273,
+        "y": 812
+      }
+    },
+    "ALE": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "MIL",
+      "name": "Alessandria",
+      "adjacent": {
+        "AST": "army",
+        "BOB": "army",
+        "CAS": "army",
+        "GEN": "army",
+        "PAV": "army"
+      },
+      "_pos": {
+        "x": 267,
+        "y": 347
+      }
+    },
+    "ALR": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "GEN",
+      "name": "Aleria",
+      "adjacent": {
+        "AJA": "army",
+        "BAS": "army"
+      },
+      "_pos": {
+        "x": 268,
+        "y": 734
+      }
+    },
+    "ALR/ec": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "ALR",
+      "adjacent": {
+        "AJA": "fleet",
+        "BAS": "fleet",
+        "CoC": "fleet"
+      },
+      "_pos": {
+        "x": 291,
+        "y": 736
+      }
+    },
+    "ALR/wc": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "ALR",
+      "adjacent": {
+        "AJA": "fleet",
+        "BAS": "fleet",
+        "NSS": "fleet",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 217,
+        "y": 659
+      }
+    },
+    "AMA": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "NAP",
+      "name": "Amalfi",
+      "adjacent": {
+        "CAT": "army",
+        "CAT/wc": "fleet",
+        "CoA": "fleet",
+        "ETS": "fleet",
+        "NAP": "both",
+        "POT": "army"
+      },
+      "_pos": {
+        "x": 969,
+        "y": 1002
+      }
+    },
+    "ANC": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Ancona",
+      "influence": "PAP",
+      "adjacent": {
+        "FAB": "army",
+        "LAd": "fleet",
+        "PES": "both",
+        "RIM": "both",
+        "SPO": "army",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 824,
+        "y": 590
+      }
+    },
+    "ANN": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "FRA",
+      "name": "Annecy",
+      "adjacent": {
+        "AOS": "army",
+        "BRC": "army",
+        "CHA": "army",
+        "GNV": "army"
+      },
+      "_pos": {
+        "x": 25,
+        "y": 142
+      }
+    },
+    "AOS": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Aosta",
+      "influence": "SAV",
+      "adjacent": {
+        "ANN": "army",
+        "CHA": "army",
+        "GNV": "army",
+        "NOV": "army",
+        "SIO": "army",
+        "TOR": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 89,
+        "y": 218
+      }
+    },
+    "AQU": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "VEN",
+      "name": "Aquileia",
+      "adjacent": {
+        "CHG": "both",
+        "LdV": "fleet",
+        "TRI": "both",
+        "TRV": "army",
+        "UDI": "army"
+      },
+      "_pos": {
+        "x": 752,
+        "y": 199
+      }
+    },
+    "ARC": {
+      "type": "land",
+      "supply_center": false,
+      "owner": null,
+      "name": "Arco",
+      "adjacent": {
+        "BRE": "army",
+        "SON": "army",
+        "TRE": "army",
+        "VER": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 560,
+        "y": 144
+      }
+    },
+    "ARE": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "FIR",
+      "name": "Arezzo",
+      "adjacent": {
+        "CHU": "army",
+        "FIR": "army",
+        "FOR": "army",
+        "SIE": "army"
+      },
+      "_pos": {
+        "x": 590,
+        "y": 524
+      }
+    },
+    "AST": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "SAV",
+      "name": "Asti",
+      "adjacent": {
+        "ALE": "army",
+        "CAS": "army",
+        "GEN": "army",
+        "SAL": "army",
+        "SVN": "army",
+        "TOR": "army"
+      },
+      "_pos": {
+        "x": 211,
+        "y": 358
+      }
+    },
+    "BAR": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Bari",
+      "influence": "NAP",
+      "adjacent": {
+        "CoB": "fleet",
+        "FOG": "army",
+        "FOG/ec": "fleet",
+        "FOG/wc": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 1165,
+        "y": 858
+      }
+    },
+    "BAS": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Bastia",
+      "influence": "GEN",
+      "adjacent": {
+        "ALR": "army",
+        "ALR/ec": "fleet",
+        "ALR/wc": "fleet",
+        "CoC": "fleet",
+        "GoG": "fleet",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 289,
+        "y": 598
+      }
+    },
+    "BAv": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Bacino Avventura",
+      "adjacent": {
+        "CoS": "fleet",
+        "ETS": "fleet",
+        "MES": "fleet",
+        "PAL": "fleet",
+        "PAN": "fleet",
+        "TdL": "fleet",
+        "WMS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 598,
+        "y": 1252
+      }
+    },
+    "BdG": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Bacino del Giglio",
+      "adjacent": {
+        "CoC": "fleet",
+        "ELB": "fleet",
+        "ELS": "fleet",
+        "ETS": "fleet",
+        "GRO": "fleet",
+        "LIV": "fleet",
+        "OST": "fleet",
+        "PIO": "fleet",
+        "PIS": "fleet",
+        "ROM": "fleet",
+        "VIT": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 538,
+        "y": 783
+      }
+    },
+    "BEN": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "PAP",
+      "name": "Benevento",
+      "immobile": true,
+      "adjacent": {
+        "FOG": "army",
+        "PES": "army",
+        "POT": "army",
+        "SUL": "army"
+      },
+      "_pos": {
+        "x": 916,
+        "y": 808
+      }
+    },
+    "BER": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Bergamo",
+      "influence": "VEN",
+      "adjacent": {
+        "BRE": "army",
+        "LOD": "army",
+        "MIL": "army",
+        "SON": "army"
+      },
+      "_pos": {
+        "x": 362,
+        "y": 182
+      }
+    },
+    "BOB": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "MIL",
+      "name": "Bobbio",
+      "adjacent": {
+        "ALE": "army",
+        "CRE": "army",
+        "GEN": "army",
+        "LOD": "army",
+        "PAV": "army",
+        "PIA": "army"
+      },
+      "_pos": {
+        "x": 363,
+        "y": 322
+      }
+    },
+    "BOL": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "PAP",
+      "name": "Bologna",
+      "adjacent": {
+        "CdR": "army",
+        "FER": "army",
+        "MOD": "army",
+        "RAV": "army"
+      },
+      "_pos": {
+        "x": 527,
+        "y": 410
+      }
+    },
+    "BRC": {
+      "type": "land",
+      "supply_center": false,
+      "owner": null,
+      "name": "Briançon",
+      "aliases": [
+        "Briancon"
+      ],
+      "adjacent": {
+        "ANN": "army",
+        "CHA": "army",
+        "NIZ": "army",
+        "SAL": "army",
+        "TOR": "army"
+      },
+      "_pos": {
+        "x": 29,
+        "y": 440
+      }
+    },
+    "BRE": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "VEN",
+      "name": "Brescia",
+      "adjacent": {
+        "ARC": "army",
+        "BER": "army",
+        "CRE": "army",
+        "LOD": "army",
+        "SON": "army",
+        "VER": "army"
+      },
+      "_pos": {
+        "x": 417,
+        "y": 245
+      }
+    },
+    "BRI": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "NAP",
+      "name": "Brindisi",
+      "adjacent": {
+        "CoB": "fleet",
+        "FOG": "army",
+        "FOG/ec": "fleet",
+        "OTR": "fleet",
+        "TAR": "both"
+      },
+      "_pos": {
+        "x": 1315,
+        "y": 960
+      }
+    },
+    "CAd": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Central Adriatic Sea",
+      "adjacent": {
+        "AdS": "fleet",
+        "DAL": "fleet",
+        "LAd": "fleet",
+        "LdV": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 983,
+        "y": 585
+      }
+    },
+    "CAG": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Cagliari",
+      "influence": "NAP",
+      "adjacent": {
+        "ORI": "army",
+        "ORI/ec": "fleet",
+        "ORI/wc": "fleet",
+        "SSS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 241,
+        "y": 1174
+      }
+    },
+    "CAL": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Caltanissetta",
+      "adjacent": {
+        "AGR": "army",
+        "CTN": "army",
+        "MES": "army",
+        "PAL": "army"
+      },
+      "_pos": {
+        "x": 886,
+        "y": 1348
+      }
+    },
+    "CAS": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "SAV",
+      "name": "Casale",
+      "adjacent": {
+        "ALE": "army",
+        "AST": "army",
+        "MIL": "army",
+        "PAV": "army",
+        "TOR": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 237,
+        "y": 299
+      }
+    },
+    "CAT": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Catanzaro",
+      "adjacent": {
+        "AMA": "army",
+        "FOG": "army",
+        "POT": "army",
+        "REG": "army",
+        "TAR": "army"
+      },
+      "_pos": {
+        "x": 1074,
+        "y": 1030
+      }
+    },
+    "CAT/ec": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "CAT",
+      "adjacent": {
+        "GoT": "fleet",
+        "IIS": "fleet",
+        "REG": "fleet",
+        "TAR": "fleet"
+      },
+      "_pos": {
+        "x": 1187,
+        "y": 1156
+      }
+    },
+    "CAT/wc": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "CAT",
+      "adjacent": {
+        "AMA": "fleet",
+        "CoA": "fleet",
+        "REG": "fleet"
+      },
+      "_pos": {
+        "x": 1043,
+        "y": 1073
+      }
+    },
+    "CdR": {
+      "type": "land",
+      "supply_center": false,
+      "owner": null,
+      "name": "Castel del Rio",
+      "adjacent": {
+        "BOL": "army",
+        "FIR": "army",
+        "FOR": "army",
+        "PRA": "army",
+        "RAV": "army"
+      },
+      "_pos": {
+        "x": 570,
+        "y": 453
+      }
+    },
+    "CHA": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "SAV",
+      "name": "Chambéry",
+      "aliases": [
+        "Chambery"
+      ],
+      "adjacent": {
+        "ANN": "army",
+        "AOS": "army",
+        "BRC": "army",
+        "TOR": "army"
+      },
+      "_pos": {
+        "x": 57,
+        "y": 260
+      }
+    },
+    "CHG": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "VEN",
+      "name": "Chioggia",
+      "adjacent": {
+        "ADR": "both",
+        "AQU": "both",
+        "LdV": "fleet",
+        "PAD": "army",
+        "TRV": "army",
+        "VEN": "both"
+      },
+      "_pos": {
+        "x": 729,
+        "y": 219
+      }
+    },
+    "CHU": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Chiusi",
+      "adjacent": {
+        "ARE": "army",
+        "FAB": "army",
+        "PER": "army",
+        "SIE": "army",
+        "SPO": "army",
+        "URB": "army",
+        "VIT": "army"
+      },
+      "_pos": {
+        "x": 664,
+        "y": 547
+      }
+    },
+    "CMC": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Comacchio",
+      "influence": "FRA",
+      "adjacent": {
+        "ADR": "both",
+        "FER": "army",
+        "LAd": "fleet",
+        "LdV": "fleet",
+        "RAV": "both"
+      },
+      "_pos": {
+        "x": 648,
+        "y": 352
+      }
+    },
+    "CoA": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Coast of Amalfi",
+      "adjacent": {
+        "AMA": "fleet",
+        "CAT/wc": "fleet",
+        "ETS": "fleet",
+        "REG": "fleet",
+        "TdL": "fleet"
+      },
+      "_pos": {
+        "x": 1018,
+        "y": 1123
+      }
+    },
+    "CoB": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Coast of Bari",
+      "adjacent": {
+        "AdS": "fleet",
+        "BAR": "fleet",
+        "BRI": "fleet",
+        "FOG/ec": "fleet",
+        "OTR": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 1332,
+        "y": 846
+      }
+    },
+    "CoC": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Channel of Corsica",
+      "adjacent": {
+        "AJA": "fleet",
+        "ALR/ec": "fleet",
+        "BAS": "fleet",
+        "BdG": "fleet",
+        "ELB": "fleet",
+        "ELS": "fleet",
+        "GoG": "fleet",
+        "NSS": "fleet",
+        "ORI/ec": "fleet",
+        "SAS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 362,
+        "y": 837
+      }
+    },
+    "COM": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Como",
+      "influence": "MIL",
+      "adjacent": {
+        "MIL": "army",
+        "NOV": "army",
+        "SON": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 252,
+        "y": 210
+      }
+    },
+    "CoS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Channel of Sicilia",
+      "aliases": [
+        "Channel of Sicily"
+      ],
+      "adjacent": {
+        "AGR": "fleet",
+        "BAv": "fleet",
+        "EMS": "fleet",
+        "FdP": "fleet",
+        "IIS": "fleet",
+        "MAL": "fleet",
+        "PAL": "fleet",
+        "PAN": "fleet",
+        "SIR": "fleet"
+      },
+      "_pos": {
+        "x": 696,
+        "y": 1419
+      }
+    },
+    "CRE": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "MIL",
+      "name": "Cremona",
+      "adjacent": {
+        "ADR": "army",
+        "BOB": "army",
+        "BRE": "army",
+        "LOD": "army",
+        "MAN": "army",
+        "PIA": "army",
+        "VER": "army"
+      },
+      "_pos": {
+        "x": 417,
+        "y": 288
+      }
+    },
+    "CTN": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Catania",
+      "influence": "NAP",
+      "adjacent": {
+        "AGR": "army",
+        "CAL": "army",
+        "IIS": "fleet",
+        "MES": "both",
+        "SIR": "both",
+        "SoM": "fleet"
+      },
+      "_pos": {
+        "x": 964,
+        "y": 1370
+      }
+    },
+    "DAL": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Dalmatian Sea",
+      "adjacent": {
+        "AdS": "fleet",
+        "CAd": "fleet",
+        "FIU": "fleet",
+        "LdV": "fleet",
+        "POL": "fleet",
+        "TRI": "fleet",
+        "ZAR": "fleet"
+      },
+      "_pos": {
+        "x": 902,
+        "y": 403
+      }
+    },
+    "DOM": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "FRA",
+      "name": "Domodossola",
+      "adjacent": {
+        "GNV": "army",
+        "NOV": "army",
+        "SIO": "army"
+      },
+      "_pos": {
+        "x": 204,
+        "y": 66
+      }
+    },
+    "EGa": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "East Gateway",
+      "adjacent": {
+        "GoT": "fleet",
+        "OIS": "fleet",
+        "OTR": "fleet"
+      },
+      "_pos": {
+        "x": 1354,
+        "y": 1209
+      }
+    },
+    "ELB": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Elba",
+      "influence": "PIS",
+      "adjacent": {
+        "BdG": "fleet",
+        "CoC": "fleet",
+        "ELS": "fleet"
+      },
+      "_pos": {
+        "x": 427,
+        "y": 611
+      }
+    },
+    "ELS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Eastern Ligurian Sea",
+      "adjacent": {
+        "BdG": "fleet",
+        "CoC": "fleet",
+        "ELB": "fleet",
+        "GoG": "fleet",
+        "PIS": "fleet",
+        "SAR": "fleet",
+        "SPE": "fleet"
+      },
+      "_pos": {
+        "x": 386,
+        "y": 548
+      }
+    },
+    "EMS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Eastern Mediterranean Sea",
+      "adjacent": {
+        "CoS": "fleet",
+        "IIS": "fleet",
+        "MAL": "fleet",
+        "OIS": "fleet"
+      },
+      "_pos": {
+        "x": 1158,
+        "y": 1447
+      }
+    },
+    "ETS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Eastern Tyrrhenian Sea",
+      "aliases": [
+        "Eastern Thyrrenean Sea"
+      ],
+      "adjacent": {
+        "AMA": "fleet",
+        "BAv": "fleet",
+        "BdG": "fleet",
+        "CoA": "fleet",
+        "FRO": "fleet",
+        "NAP": "fleet",
+        "OST": "fleet",
+        "TdL": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 713,
+        "y": 988
+      }
+    },
+    "FAB": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Fabriano",
+      "adjacent": {
+        "ANC": "army",
+        "CHU": "army",
+        "RIM": "army",
+        "URB": "army"
+      },
+      "_pos": {
+        "x": 744,
+        "y": 567
+      }
+    },
+    "FdP": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Fossa di Pantelleria",
+      "adjacent": {
+        "AFR": "fleet",
+        "CoS": "fleet",
+        "MAL": "fleet",
+        "PAN": "fleet",
+        "WMS": "fleet"
+      },
+      "_pos": {
+        "x": 740,
+        "y": 1536
+      }
+    },
+    "FER": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "FRA",
+      "name": "Ferrara",
+      "adjacent": {
+        "ADR": "army",
+        "BOL": "army",
+        "CMC": "army",
+        "MAN": "army",
+        "MOD": "army"
+      },
+      "_pos": {
+        "x": 591,
+        "y": 344
+      }
+    },
+    "FIR": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "FIR",
+      "name": "Firenze",
+      "aliases": [
+        "Florence"
+      ],
+      "adjacent": {
+        "ARE": "army",
+        "CdR": "army",
+        "LIV": "army",
+        "PIO": "army",
+        "PRA": "army"
+      },
+      "_pos": {
+        "x": 523,
+        "y": 517
+      }
+    },
+    "FIU": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "VEN",
+      "name": "Fiume",
+      "aliases": [
+        "Rijeka"
+      ],
+      "adjacent": {
+        "DAL": "fleet",
+        "POL": "both",
+        "RAG": "army",
+        "SPA": "army",
+        "TRI": "army",
+        "ZAR": "both"
+      },
+      "_pos": {
+        "x": 955,
+        "y": 335
+      }
+    },
+    "FOG": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Foggia",
+      "adjacent": {
+        "BAR": "army",
+        "BEN": "army",
+        "BRI": "army",
+        "CAT": "army",
+        "PES": "army",
+        "POT": "army",
+        "TAR": "army"
+      },
+      "_pos": {
+        "x": 1010,
+        "y": 788
+      }
+    },
+    "FOG/ec": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "FOG",
+      "adjacent": {
+        "BAR": "fleet",
+        "BRI": "fleet",
+        "CoB": "fleet"
+      },
+      "_pos": {
+        "x": 1210,
+        "y": 879
+      }
+    },
+    "FOG/wc": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "FOG",
+      "adjacent": {
+        "BAR": "fleet",
+        "PES": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 1057,
+        "y": 726
+      }
+    },
+    "FOR": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Forlì",
+      "aliases": [
+        "Forli"
+      ],
+      "adjacent": {
+        "ARE": "army",
+        "CdR": "army",
+        "RAV": "army",
+        "RIM": "army",
+        "URB": "army"
+      },
+      "_pos": {
+        "x": 618,
+        "y": 455
+      }
+    },
+    "FRO": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Frosinone",
+      "adjacent": {
+        "ETS": "fleet",
+        "NAP": "both",
+        "OST": "both",
+        "ROM": "army",
+        "SUL": "army"
+      },
+      "_pos": {
+        "x": 738,
+        "y": 836
+      }
+    },
+    "GEN": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "GEN",
+      "name": "Genova",
+      "aliases": [
+        "Genoa"
+      ],
+      "adjacent": {
+        "ALE": "army",
+        "AST": "army",
+        "BOB": "army",
+        "GoG": "fleet",
+        "SPE": "both",
+        "SVN": "both"
+      },
+      "_pos": {
+        "x": 318,
+        "y": 406
+      }
+    },
+    "GNV": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Genève",
+      "aliases": [
+        "Geneve",
+        "Geneva",
+        "Ginevra"
+      ],
+      "adjacent": {
+        "ANN": "army",
+        "AOS": "army",
+        "DOM": "army",
+        "SIO": "army"
+      },
+      "_pos": {
+        "x": 87,
+        "y": 90
+      }
+    },
+    "GoG": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Gulf of Genova",
+      "aliases": [
+        "Gulf of Genoa"
+      ],
+      "adjacent": {
+        "BAS": "fleet",
+        "CoC": "fleet",
+        "ELS": "fleet",
+        "GEN": "fleet",
+        "SPE": "fleet",
+        "SVN": "fleet",
+        "VTM": "fleet",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 274,
+        "y": 519
+      }
+    },
+    "GoT": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Gulf of Taranto",
+      "adjacent": {
+        "CAT/ec": "fleet",
+        "EGa": "fleet",
+        "IIS": "fleet",
+        "OIS": "fleet",
+        "OTR": "fleet",
+        "TAR": "fleet"
+      },
+      "_pos": {
+        "x": 1234,
+        "y": 1124
+      }
+    },
+    "GRO": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Grosseto",
+      "influence": "PIS",
+      "adjacent": {
+        "BdG": "fleet",
+        "PIO": "both",
+        "SIE": "army",
+        "VIT": "both"
+      },
+      "_pos": {
+        "x": 532,
+        "y": 676
+      }
+    },
+    "IIS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Inner Ionian Sea",
+      "adjacent": {
+        "CAT/ec": "fleet",
+        "CTN": "fleet",
+        "CoS": "fleet",
+        "EMS": "fleet",
+        "GoT": "fleet",
+        "OIS": "fleet",
+        "REG": "fleet",
+        "SIR": "fleet",
+        "SoM": "fleet"
+      },
+      "_pos": {
+        "x": 1165,
+        "y": 1216
+      }
+    },
+    "LAd": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Litorale Adriatico",
+      "adjacent": {
+        "ANC": "fleet",
+        "CAd": "fleet",
+        "CMC": "fleet",
+        "LdV": "fleet",
+        "RAV": "fleet",
+        "RIM": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 759,
+        "y": 465
+      }
+    },
+    "LAQ": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "L'Aquila",
+      "aliases": [
+        "Aquila"
+      ],
+      "influence": "PAP",
+      "adjacent": {
+        "SPO": "army",
+        "SUL": "army"
+      },
+      "_pos": {
+        "x": 812,
+        "y": 736
+      }
+    },
+    "LdV": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Laguna di Venezia",
+      "aliases": [
+        "Venetian Lagoon"
+      ],
+      "adjacent": {
+        "ADR": "fleet",
+        "AQU": "fleet",
+        "CAd": "fleet",
+        "CHG": "fleet",
+        "CMC": "fleet",
+        "DAL": "fleet",
+        "LAd": "fleet",
+        "TRI": "fleet",
+        "VEN": "fleet"
+      },
+      "_pos": {
+        "x": 720,
+        "y": 264
+      }
+    },
+    "LIV": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "FIR",
+      "name": "Livorno",
+      "aliases": [
+        "Leghorn"
+      ],
+      "adjacent": {
+        "BdG": "fleet",
+        "FIR": "army",
+        "PIO": "both",
+        "PIS": "both"
+      },
+      "_pos": {
+        "x": 460,
+        "y": 580
+      }
+    },
+    "LOD": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "MIL",
+      "name": "Lodi",
+      "adjacent": {
+        "BER": "army",
+        "BOB": "army",
+        "BRE": "army",
+        "CRE": "army",
+        "MIL": "army",
+        "PAV": "army"
+      },
+      "_pos": {
+        "x": 363,
+        "y": 277
+      }
+    },
+    "LUC": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Lucca",
+      "influence": "FIR",
+      "adjacent": {
+        "PIS": "army",
+        "PRA": "army",
+        "SAR": "army"
+      },
+      "_pos": {
+        "x": 455,
+        "y": 467
+      }
+    },
+    "MAL": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Malta",
+      "adjacent": {
+        "CoS": "fleet",
+        "EMS": "fleet",
+        "FdP": "fleet"
+      },
+      "_pos": {
+        "x": 885,
+        "y": 1566
+      }
+    },
+    "MAN": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Mantova",
+      "aliases": [
+        "Mantua"
+      ],
+      "adjacent": {
+        "ADR": "army",
+        "CRE": "army",
+        "FER": "army",
+        "MOD": "army",
+        "PAR": "army",
+        "PIA": "army"
+      },
+      "_pos": {
+        "x": 479,
+        "y": 326
+      }
+    },
+    "MES": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Messina",
+      "adjacent": {
+        "BAv": "fleet",
+        "CAL": "army",
+        "CTN": "both",
+        "PAL": "both",
+        "SoM": "fleet",
+        "TdL": "fleet"
+      },
+      "_pos": {
+        "x": 999,
+        "y": 1262
+      }
+    },
+    "MIL": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "MIL",
+      "name": "Milano",
+      "aliases": [
+        "Milan"
+      ],
+      "adjacent": {
+        "BER": "army",
+        "CAS": "army",
+        "COM": "army",
+        "LOD": "army",
+        "PAV": "army",
+        "SON": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 308,
+        "y": 247
+      }
+    },
+    "MOD": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Modena",
+      "adjacent": {
+        "BOL": "army",
+        "FER": "army",
+        "MAN": "army",
+        "PAR": "army"
+      },
+      "_pos": {
+        "x": 492,
+        "y": 389
+      }
+    },
+    "NAP": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "NAP",
+      "name": "Napoli",
+      "aliases": [
+        "Naples"
+      ],
+      "adjacent": {
+        "AMA": "both",
+        "ETS": "fleet",
+        "FRO": "both",
+        "POT": "army",
+        "SUL": "army"
+      },
+      "_pos": {
+        "x": 834,
+        "y": 873
+      }
+    },
+    "NIZ": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Nizza",
+      "aliases": [
+        "Nice"
+      ],
+      "influence": "SAV",
+      "adjacent": {
+        "BRC": "army",
+        "SAL": "army",
+        "VTM": "both",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 24,
+        "y": 566
+      }
+    },
+    "NOV": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "MIL",
+      "name": "Novara",
+      "adjacent": {
+        "AOS": "army",
+        "COM": "army",
+        "DOM": "army",
+        "SIO": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 187,
+        "y": 186
+      }
+    },
+    "NSS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Northern Sardinian Sea",
+      "adjacent": {
+        "AJA": "fleet",
+        "ALR/wc": "fleet",
+        "CoC": "fleet",
+        "ORI/wc": "fleet",
+        "SAS": "fleet",
+        "SSS": "fleet",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 70,
+        "y": 929
+      }
+    },
+    "OIS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Outer Ionian Sea",
+      "adjacent": {
+        "EGa": "fleet",
+        "EMS": "fleet",
+        "GoT": "fleet",
+        "IIS": "fleet"
+      },
+      "_pos": {
+        "x": 1258,
+        "y": 1269
+      }
+    },
+    "ORI": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Oristano",
+      "adjacent": {
+        "CAG": "army",
+        "SAS": "army"
+      },
+      "_pos": {
+        "x": 257,
+        "y": 1031
+      }
+    },
+    "ORI/ec": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "ORI",
+      "adjacent": {
+        "CAG": "fleet",
+        "CoC": "fleet",
+        "SAS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 326,
+        "y": 1033
+      }
+    },
+    "ORI/wc": {
+      "type": "coast",
+      "supply_center": false,
+      "parent": "ORI",
+      "adjacent": {
+        "CAG": "fleet",
+        "NSS": "fleet",
+        "SAS": "fleet",
+        "SSS": "fleet"
+      },
+      "_pos": {
+        "x": 192,
+        "y": 1033
+      }
+    },
+    "OST": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Ostia",
+      "influence": "PAP",
+      "adjacent": {
+        "BdG": "fleet",
+        "ETS": "fleet",
+        "FRO": "both",
+        "ROM": "both"
+      },
+      "_pos": {
+        "x": 682,
+        "y": 802
+      }
+    },
+    "OTR": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Channel of Otranto",
+      "aliases": [
+        "Strait of Otranto"
+      ],
+      "adjacent": {
+        "BRI": "fleet",
+        "CoB": "fleet",
+        "EGa": "fleet",
+        "GoT": "fleet",
+        "TAR": "fleet"
+      },
+      "_pos": {
+        "x": 1366,
+        "y": 1034
+      }
+    },
+    "PAD": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Padova",
+      "aliases": [
+        "Padua"
+      ],
+      "influence": "VEN",
+      "adjacent": {
+        "ADR": "army",
+        "CHG": "army",
+        "TRV": "army",
+        "VER": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 604,
+        "y": 249
+      }
+    },
+    "PAL": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "NAP",
+      "name": "Palermo",
+      "adjacent": {
+        "AGR": "both",
+        "BAv": "fleet",
+        "CAL": "army",
+        "CoS": "fleet",
+        "MES": "both"
+      },
+      "_pos": {
+        "x": 684,
+        "y": 1292
+      }
+    },
+    "PAN": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Pantelleria",
+      "adjacent": {
+        "BAv": "fleet",
+        "CoS": "fleet",
+        "FdP": "fleet",
+        "WMS": "fleet"
+      },
+      "_pos": {
+        "x": 624,
+        "y": 1470
+      }
+    },
+    "PAR": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Parma",
+      "adjacent": {
+        "MAN": "army",
+        "MOD": "army",
+        "PIA": "army",
+        "SAR": "army"
+      },
+      "_pos": {
+        "x": 452,
+        "y": 379
+      }
+    },
+    "PAV": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "MIL",
+      "name": "Pavia",
+      "adjacent": {
+        "ALE": "army",
+        "BOB": "army",
+        "CAS": "army",
+        "LOD": "army",
+        "MIL": "army"
+      },
+      "_pos": {
+        "x": 305,
+        "y": 289
+      }
+    },
+    "PER": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "PAP",
+      "name": "Perugia",
+      "adjacent": {
+        "CHU": "army",
+        "SPO": "army"
+      },
+      "_pos": {
+        "x": 701,
+        "y": 630
+      }
+    },
+    "PES": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Pescara",
+      "adjacent": {
+        "ANC": "both",
+        "BEN": "army",
+        "FOG": "army",
+        "FOG/wc": "fleet",
+        "TdT": "fleet"
+      },
+      "_pos": {
+        "x": 911,
+        "y": 703
+      }
+    },
+    "PIA": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "MIL",
+      "name": "Piacenza",
+      "adjacent": {
+        "BOB": "army",
+        "CRE": "army",
+        "MAN": "army",
+        "PAR": "army",
+        "SAR": "army"
+      },
+      "_pos": {
+        "x": 403,
+        "y": 366
+      }
+    },
+    "PIO": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Piombino",
+      "influence": "FIR",
+      "adjacent": {
+        "BdG": "fleet",
+        "FIR": "army",
+        "GRO": "both",
+        "LIV": "both",
+        "SIE": "army"
+      },
+      "_pos": {
+        "x": 491,
+        "y": 619
+      }
+    },
+    "PIS": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "PIS",
+      "name": "Pisa",
+      "adjacent": {
+        "BdG": "fleet",
+        "ELS": "fleet",
+        "LIV": "both",
+        "LUC": "army",
+        "PRA": "army",
+        "SAR": "both"
+      },
+      "_pos": {
+        "x": 432,
+        "y": 519
+      }
+    },
+    "POL": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Pola",
+      "aliases": [
+        "Pula"
+      ],
+      "influence": "VEN",
+      "adjacent": {
+        "DAL": "fleet",
+        "FIU": "both",
+        "TRI": "both"
+      },
+      "_pos": {
+        "x": 823,
+        "y": 297
+      }
+    },
+    "POT": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Potenza",
+      "adjacent": {
+        "AMA": "army",
+        "BEN": "army",
+        "CAT": "army",
+        "FOG": "army",
+        "NAP": "army",
+        "SUL": "army"
+      },
+      "_pos": {
+        "x": 960,
+        "y": 883
+      }
+    },
+    "PRA": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "FIR",
+      "name": "Prato",
+      "adjacent": {
+        "CdR": "army",
+        "FIR": "army",
+        "LUC": "army",
+        "PIS": "army"
+      },
+      "_pos": {
+        "x": 500,
+        "y": 451
+      }
+    },
+    "RAG": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": null,
+      "name": "Ragusa",
+      "aliases": [
+        "Dubrovnik"
+      ],
+      "adjacent": {
+        "AdS": "fleet",
+        "FIU": "army",
+        "SPA": "both"
+      },
+      "_pos": {
+        "x": 1306,
+        "y": 636
+      }
+    },
+    "RAV": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Ravenna",
+      "influence": "PAP",
+      "adjacent": {
+        "BOL": "army",
+        "CMC": "both",
+        "CdR": "army",
+        "FOR": "army",
+        "LAd": "fleet",
+        "RIM": "both"
+      },
+      "_pos": {
+        "x": 656,
+        "y": 399
+      }
+    },
+    "REG": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Reggio Calabria",
+      "aliases": [
+        "Reggio"
+      ],
+      "influence": "NAP",
+      "adjacent": {
+        "CAT": "army",
+        "CAT/ec": "fleet",
+        "CAT/wc": "fleet",
+        "CoA": "fleet",
+        "IIS": "fleet",
+        "SoM": "fleet",
+        "TdL": "fleet"
+      },
+      "_pos": {
+        "x": 1068,
+        "y": 1305
+      }
+    },
+    "RIM": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Rimini",
+      "adjacent": {
+        "ANC": "both",
+        "FAB": "army",
+        "FOR": "army",
+        "LAd": "fleet",
+        "RAV": "both",
+        "URB": "army"
+      },
+      "_pos": {
+        "x": 779,
+        "y": 502
+      }
+    },
+    "ROM": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "PAP",
+      "name": "Roma",
+      "aliases": [
+        "Rome"
+      ],
+      "adjacent": {
+        "BdG": "fleet",
+        "FRO": "army",
+        "OST": "both",
+        "SPO": "army",
+        "SUL": "army",
+        "VIT": "both"
+      },
+      "_pos": {
+        "x": 642,
+        "y": 756
+      }
+    },
+    "SAL": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "SAV",
+      "name": "Saluzzo",
+      "adjacent": {
+        "AST": "army",
+        "BRC": "army",
+        "NIZ": "army",
+        "SVN": "army",
+        "TOR": "army",
+        "VTM": "army"
+      },
+      "_pos": {
+        "x": 132,
+        "y": 399
+      }
+    },
+    "SAR": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": null,
+      "name": "Sarzana",
+      "adjacent": {
+        "ELS": "fleet",
+        "LUC": "army",
+        "PAR": "army",
+        "PIA": "army",
+        "PIS": "both",
+        "SPE": "both"
+      },
+      "_pos": {
+        "x": 420,
+        "y": 461
+      }
+    },
+    "SAS": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Sassari",
+      "influence": "GEN",
+      "adjacent": {
+        "CoC": "fleet",
+        "NSS": "fleet",
+        "ORI": "army",
+        "ORI/ec": "fleet",
+        "ORI/wc": "fleet"
+      },
+      "_pos": {
+        "x": 238,
+        "y": 877
+      }
+    },
+    "SIE": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "PIS",
+      "name": "Siena",
+      "adjacent": {
+        "ARE": "army",
+        "CHU": "army",
+        "GRO": "army",
+        "PIO": "army",
+        "VIT": "army"
+      },
+      "_pos": {
+        "x": 592,
+        "y": 593
+      }
+    },
+    "SIO": {
+      "type": "land",
+      "supply_center": false,
+      "owner": null,
+      "name": "Sion",
+      "adjacent": {
+        "AOS": "army",
+        "DOM": "army",
+        "GNV": "army",
+        "NOV": "army"
+      },
+      "_pos": {
+        "x": 145,
+        "y": 153
+      }
+    },
+    "SIR": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Siracusa",
+      "aliases": [
+        "Syracuse"
+      ],
+      "influence": "NAP",
+      "adjacent": {
+        "AGR": "both",
+        "CTN": "both",
+        "CoS": "fleet",
+        "IIS": "fleet"
+      },
+      "_pos": {
+        "x": 959,
+        "y": 1479
+      }
+    },
+    "SoM": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Strait of Messina",
+      "aliases": [
+        "Stretto di Messina"
+      ],
+      "adjacent": {
+        "CTN": "fleet",
+        "IIS": "fleet",
+        "MES": "fleet",
+        "REG": "fleet",
+        "TdL": "fleet"
+      },
+      "_pos": {
+        "x": 1011,
+        "y": 1235
+      }
+    },
+    "SON": {
+      "type": "land",
+      "supply_center": false,
+      "owner": null,
+      "name": "Sondrio",
+      "adjacent": {
+        "ARC": "army",
+        "BER": "army",
+        "BRE": "army",
+        "COM": "army",
+        "MIL": "army",
+        "TRE": "army"
+      },
+      "_pos": {
+        "x": 389,
+        "y": 136
+      }
+    },
+    "SPA": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "VEN",
+      "name": "Spalato",
+      "aliases": [
+        "Split"
+      ],
+      "adjacent": {
+        "AdS": "fleet",
+        "FIU": "army",
+        "RAG": "both",
+        "ZAR": "both"
+      },
+      "_pos": {
+        "x": 1188,
+        "y": 548
+      }
+    },
+    "SPE": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "La Spezia",
+      "aliases": [
+        "Spezia"
+      ],
+      "influence": "GEN",
+      "adjacent": {
+        "ELS": "fleet",
+        "GEN": "both",
+        "GoG": "fleet",
+        "SAR": "both"
+      },
+      "_pos": {
+        "x": 376,
+        "y": 439
+      }
+    },
+    "SPO": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Spoleto",
+      "adjacent": {
+        "ANC": "army",
+        "CHU": "army",
+        "LAQ": "army",
+        "PER": "army",
+        "ROM": "army",
+        "SUL": "army",
+        "VIT": "army"
+      },
+      "_pos": {
+        "x": 728,
+        "y": 691
+      }
+    },
+    "SSS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Southern Sardinian Sea",
+      "adjacent": {
+        "CAG": "fleet",
+        "NSS": "fleet",
+        "ORI/wc": "fleet",
+        "WMS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 70,
+        "y": 1106
+      }
+    },
+    "SUL": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "NAP",
+      "name": "Sulmona",
+      "adjacent": {
+        "BEN": "army",
+        "FRO": "army",
+        "LAQ": "army",
+        "NAP": "army",
+        "POT": "army",
+        "ROM": "army",
+        "SPO": "army"
+      },
+      "_pos": {
+        "x": 851,
+        "y": 816
+      }
+    },
+    "SVN": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "GEN",
+      "name": "Savona",
+      "adjacent": {
+        "AST": "army",
+        "GEN": "both",
+        "GoG": "fleet",
+        "SAL": "army",
+        "VTM": "both"
+      },
+      "_pos": {
+        "x": 220,
+        "y": 424
+      }
+    },
+    "TAR": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Taranto",
+      "influence": "NAP",
+      "adjacent": {
+        "BRI": "both",
+        "CAT": "army",
+        "CAT/ec": "fleet",
+        "FOG": "army",
+        "GoT": "fleet",
+        "OTR": "fleet"
+      },
+      "_pos": {
+        "x": 1143,
+        "y": 979
+      }
+    },
+    "TdL": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Terrazzo delle Lipari",
+      "adjacent": {
+        "BAv": "fleet",
+        "CoA": "fleet",
+        "ETS": "fleet",
+        "MES": "fleet",
+        "REG": "fleet",
+        "SoM": "fleet"
+      },
+      "_pos": {
+        "x": 939,
+        "y": 1156
+      }
+    },
+    "TdT": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Terrazzo delle Tremiti",
+      "adjacent": {
+        "ANC": "fleet",
+        "AdS": "fleet",
+        "BAR": "fleet",
+        "CAd": "fleet",
+        "CoB": "fleet",
+        "FOG/wc": "fleet",
+        "LAd": "fleet",
+        "PES": "fleet"
+      },
+      "_pos": {
+        "x": 1048,
+        "y": 682
+      }
+    },
+    "TOR": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "SAV",
+      "name": "Torino",
+      "aliases": [
+        "Turin"
+      ],
+      "adjacent": {
+        "AOS": "army",
+        "AST": "army",
+        "BRC": "army",
+        "CAS": "army",
+        "CHA": "army",
+        "SAL": "army",
+        "VCL": "army"
+      },
+      "_pos": {
+        "x": 112,
+        "y": 312
+      }
+    },
+    "TRE": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Trento",
+      "aliases": [
+        "Trent"
+      ],
+      "adjacent": {
+        "ARC": "army",
+        "SON": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 489,
+        "y": 80
+      }
+    },
+    "TRI": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Trieste",
+      "adjacent": {
+        "AQU": "both",
+        "DAL": "fleet",
+        "FIU": "army",
+        "LdV": "fleet",
+        "POL": "both"
+      },
+      "_pos": {
+        "x": 796,
+        "y": 206
+      }
+    },
+    "TRV": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "VEN",
+      "name": "Treviso",
+      "adjacent": {
+        "AQU": "army",
+        "CHG": "army",
+        "PAD": "army",
+        "UDI": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 637,
+        "y": 195
+      }
+    },
+    "UDI": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Udine",
+      "influence": "VEN",
+      "adjacent": {
+        "AQU": "army",
+        "TRV": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 722,
+        "y": 96
+      }
+    },
+    "URB": {
+      "type": "land",
+      "supply_center": true,
+      "owner": null,
+      "name": "Urbino",
+      "influence": "PAP",
+      "adjacent": {
+        "CHU": "army",
+        "FAB": "army",
+        "FOR": "army",
+        "RIM": "army"
+      },
+      "_pos": {
+        "x": 700,
+        "y": 503
+      }
+    },
+    "VCL": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "SAV",
+      "name": "Vercelli",
+      "adjacent": {
+        "AOS": "army",
+        "CAS": "army",
+        "COM": "army",
+        "MIL": "army",
+        "NOV": "army",
+        "TOR": "army"
+      },
+      "_pos": {
+        "x": 205,
+        "y": 225
+      }
+    },
+    "VEN": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": "VEN",
+      "name": "Venezia",
+      "aliases": [
+        "Venice"
+      ],
+      "adjacent": {
+        "CHG": "both",
+        "LdV": "fleet"
+      },
+      "_pos": {
+        "x": 698,
+        "y": 237
+      }
+    },
+    "VER": {
+      "type": "land",
+      "supply_center": true,
+      "owner": "VEN",
+      "name": "Verona",
+      "adjacent": {
+        "ADR": "army",
+        "ARC": "army",
+        "BRE": "army",
+        "CRE": "army",
+        "PAD": "army",
+        "VIC": "army"
+      },
+      "_pos": {
+        "x": 532,
+        "y": 271
+      }
+    },
+    "VIC": {
+      "type": "land",
+      "supply_center": false,
+      "owner": "VEN",
+      "name": "Vicenza",
+      "adjacent": {
+        "ARC": "army",
+        "PAD": "army",
+        "TRE": "army",
+        "TRV": "army",
+        "UDI": "army",
+        "VER": "army"
+      },
+      "_pos": {
+        "x": 558,
+        "y": 226
+      }
+    },
+    "VIT": {
+      "type": "coast",
+      "supply_center": false,
+      "owner": "PAP",
+      "name": "Viterbo",
+      "adjacent": {
+        "BdG": "fleet",
+        "CHU": "army",
+        "GRO": "both",
+        "ROM": "both",
+        "SIE": "army",
+        "SPO": "army"
+      },
+      "_pos": {
+        "x": 578,
+        "y": 693
+      }
+    },
+    "VTM": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Ventimiglia",
+      "influence": "GEN",
+      "adjacent": {
+        "GoG": "fleet",
+        "NIZ": "both",
+        "SAL": "army",
+        "SVN": "both",
+        "WLS": "fleet"
+      },
+      "_pos": {
+        "x": 126,
+        "y": 502
+      }
+    },
+    "WLS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Western Ligurian Sea",
+      "adjacent": {
+        "ALR/wc": "fleet",
+        "BAS": "fleet",
+        "GoG": "fleet",
+        "NIZ": "fleet",
+        "NSS": "fleet",
+        "VTM": "fleet"
+      },
+      "_pos": {
+        "x": 124,
+        "y": 592
+      }
+    },
+    "WMS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Western Mediterranean Sea",
+      "adjacent": {
+        "AFR": "fleet",
+        "BAv": "fleet",
+        "FdP": "fleet",
+        "PAN": "fleet",
+        "SSS": "fleet",
+        "WTS": "fleet"
+      },
+      "_pos": {
+        "x": 433,
+        "y": 1345
+      }
+    },
+    "WTS": {
+      "type": "sea",
+      "supply_center": false,
+      "owner": null,
+      "name": "Western Tyrrhenian Sea",
+      "aliases": [
+        "Western Thyrrenean Sea"
+      ],
+      "adjacent": {
+        "BAv": "fleet",
+        "BdG": "fleet",
+        "CAG": "fleet",
+        "CoC": "fleet",
+        "ETS": "fleet",
+        "ORI/ec": "fleet",
+        "SSS": "fleet",
+        "WMS": "fleet"
+      },
+      "_pos": {
+        "x": 406,
+        "y": 1201
+      }
+    },
+    "ZAR": {
+      "type": "coast",
+      "supply_center": true,
+      "owner": null,
+      "name": "Zara",
+      "aliases": [
+        "Zadar"
+      ],
+      "influence": "VEN",
+      "adjacent": {
+        "AdS": "fleet",
+        "DAL": "fleet",
+        "FIU": "both",
+        "SPA": "both"
+      },
+      "_pos": {
+        "x": 1020,
+        "y": 466
+      }
+    }
+  }
+}

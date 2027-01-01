@@ -1,0 +1,25 @@
+/target
+
+# Expanded grammar written by parol for debugging. The generated parser in
+# engine/src/parser is tracked so a fresh checkout builds; build.rs updates
+# it whenever engine/orders.par changes.
+engine/orders-exp.par
+
+# Server data (accounts, sessions, games): created when the server runs.
+/users.json
+/sessions.json
+/discord.json
+/games/
+
+# Settings for run.sh, including the Discord bot's token (see .env.example).
+/.env
+*.tmp
+
+# Written by run.sh while the server runs in the background.
+/server.log
+/server.pid
+
+# Downloaded by tools/rinascimento/fetch.sh.
+/tools/rinascimento/vdiplomacy/
+__pycache__/
+deleted/
