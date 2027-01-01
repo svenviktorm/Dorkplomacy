@@ -320,6 +320,17 @@ Saved games carry a copy of their variant, so later edits to a map file
 don't affect games already running on it. The server also copies the whole
 variant folder into each new game.
 
+### Making your own
+
+We recommend [Diplo Map Tracer](https://snake-eyes.io/diplo_map_tracer/) for
+making a new variant. It runs in the browser: load a picture of your map (PNG,
+JPG or WebP), click to place the territories, then set their borders and who
+owns what. Press **Export JSON**, save the file as
+`variants/my_map/variant.json`, and check it with the `variant` command above.
+
+The tool exports the board, not a picture to play on. Add an SVG for that, as
+described below; without one, the schematic map is used.
+
 ### The map picture
 
 If the variant folder has an SVG picture (`map.svg`, or else the first
